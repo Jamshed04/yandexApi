@@ -10,8 +10,8 @@ import (
 	"os"
 	"path"
 	"path/filepath"
-	"testYaDisk/config"
-	"testYaDisk/yadisk"
+	"github.com/Jamshed04/yandexApi/config"
+	"github.com/Jamshed04/yandexApi/yadisk"
 	"time"
 )
 
